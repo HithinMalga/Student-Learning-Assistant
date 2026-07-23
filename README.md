@@ -29,3 +29,31 @@ streamlit run app.py
 ## Note
 
 Create your own Gemini API key and replace the placeholder before running the application.
+
+---
+
+## 📸 Screenshots
+
+Screenshots will be added soon.
+
+---
+
+## 🚀 Future Improvements
+
+- Voice-based learning assistant
+- Multi-language support
+- Automatic note generation
+- Learning progress tracking
+
+---
+
+## 📄 License
+
+MIT License
+
+---
+
+## 👨‍💻 Author
+
+M Hithin  
+Geethanjali College of Engineering and Technology
